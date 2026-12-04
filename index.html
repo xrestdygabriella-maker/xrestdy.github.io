@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday, Bapak Pangidoan Ambarita</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #10172f, #26365c, #11182f);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#e8c878 1px, transparent 1px);
+    background-size: 50px 50px, 90px 90px;
+    opacity: 0.3;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 700px;
+}
+
+.page {
+    display: none;
+    text-align: center;
+    padding: 45px 30px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 28px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    animation: fade 0.8s ease;
+}
+
+.page.active {
+    display: block;
+}
+
+.label {
+    color: #f5d78e;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.emoji {
+    font-size: 75px;
+    margin-bottom: 20px;
+    animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    color: #ffe6a5;
+    font-size: clamp(32px, 6vw, 52px);
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: #ffe6a5;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+p {
+    color: #e9edff;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.name {
+    color: #f5d78e;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+button {
+    border: none;
+    padding: 14px 25px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #f7d98b, #d9a943);
+    color: #202747;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+button.secondary {
+    background: transparent;
+    border: 1px solid #e8c878;
+    color: #ffe6a5;
+}
+
+.signature {
+    color: #ffe6a5;
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+.footer {
+    margin-top: 30px;
+    color: #aeb9df;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.confetti {
+    position: fixed;
+    top: -20px;
+    width: 10px;
+    height: 14px;
+    z-index: 5;
+    animation: fall 4s linear forwards;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 500px) {
+    .page {
+        padding: 35px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+    <!-- HALAMAN 1: PEMBUKA -->
+    <section class="page active">
+
+        <div class="label">A SPECIAL DAY FOR A SPECIAL PERSON</div>
+
+        <div class="emoji">🎂</div>
+
+        <h1>Happy Birthday</h1>
+
+        <div class="name">
+            Bapak Pangidoan Ambarita
+        </div>
+
+        <p>
+            Hari istimewa untuk seseorang yang telah
+            memberikan ilmu, bimbingan, dan inspirasi
+            bagi banyak mahasiswa.
+        </p>
+
+        <div class="buttons">
+            <button onclick="nextPage()">
+                Buka Kejutan ✨
+            </button>
+        </div>
+
+        <div class="footer">A LITTLE SURPRISE FROM XRESTDY</div>
+
+    </section>
+
+    <!-- HALAMAN 2: UCAPAN -->
+    <section class="page">
+
+        <div class="label">BIRTHDAY WISHES</div>
+
+        <div class="emoji">🎉</div>
+
+        <h2>Selamat Ulang Tahun, Bapak!</h2>
+
+        <p>
+            Selamat ulang tahun kepada Bapak Pangidoan Ambarita
+            yang kami hormati.
+        </p>
+
+        <p>
+            Terima kasih atas ilmu, kesabaran, dan dedikasi
+            Bapak dalam membimbing kami. Setiap pelajaran
+            dan nasihat yang Bapak berikan menjadi bekal
+            berharga untuk perjalanan masa depan kami.
+        </p>
+
+        <p>
+            Semoga hari istimewa ini membawa kebahagiaan
+            dan kenangan indah bagi Bapak.
+        </p>
+
+        <div class="buttons">
+            <button class="secondary" onclick="prevPage()">Kembali</button>
+            <button onclick="nextPage()">Baca Doa 💛</button>
+        </div>
+
+    </section>
+
+    <!-- HALAMAN 3: DOA -->
+    <section class="page">
+
+        <div class="label">PRAYERS & BLESSINGS</div>
+
+        <div class="emoji">🙏</div>
+
+        <h2>Doa dan Harapan Terbaik</h2>
+
+        <p>
+            Semoga Tuhan senantiasa menyertai setiap langkah
+            Bapak, memberikan kesehatan, umur panjang,
+            kebahagiaan, dan kedamaian dalam kehidupan.
+        </p>
+
+        <p>
+            Kiranya Tuhan memberkati setiap pekerjaan,
+            pelayanan, dan tanggung jawab yang Bapak jalani.
+            Semoga segala rencana dan harapan yang baik
+            dapat terwujud pada waktu yang tepat.
+        </p>
+
+        <p>
+            Semoga Bapak selalu diberikan hati yang penuh
+            sukacita, kekuatan dalam setiap keadaan,
+            serta kasih yang terus menginspirasi
+            orang-orang di sekitar Bapak.
+        </p>
+
+        <div class="buttons">
+            <button class="secondary" onclick="prevPage()">Kembali</button>
+            <button onclick="nextPage()">Pesan Terakhir 💌</button>
+        </div>
+
+    </section>
+
+    <!-- HALAMAN 4: PENUTUP -->
+    <section class="page">
+
+        <div class="label">WITH RESPECT & GRATITUDE</div>
+
+        <div class="emoji">🌟</div>
+
+        <h2>Terima Kasih, Bapak</h2>
+
+        <p>
+            Terima kasih telah menjadi bagian penting
+            dalam perjalanan belajar kami.
+        </p>
+
+        <p>
+            Semoga setiap kebaikan yang Bapak tanamkan
+            kembali kepada Bapak dalam bentuk berkat
+            dan kebahagiaan yang berlimpah.
+        </p>
+
+        <p>
+            Selamat ulang tahun sekali lagi,
+            Bapak Pangidoan Ambarita.
+        </p>
+
+        <p class="signature">
+            Dengan hormat dan doa terbaik,<br>
+            Xrestdy 💛
+        </p>
+
+        <div class="buttons">
+            <button class="secondary" onclick="prevPage()">Kembali</button>
+            <button onclick="restart()">Ulang dari Awal ↻</button>
+        </div>
+
+        <div class="footer">MADE WITH LOVE & GRATITUDE</div>
+
+    </section>
+
+</div>
+
+<script>
+var currentPage = 0;
+var pages = document.querySelectorAll(".page");
+
+function showPage(index) {
+    pages[currentPage].classList.remove("active");
+
+    currentPage = index;
+
+    pages[currentPage].classList.add("active");
+
+    window.scrollTo(0, 0);
+}
+
+function nextPage() {
+    if (currentPage < pages.length - 1) {
+        showPage(currentPage + 1);
+        createConfetti();
+    }
+}
+
+function prevPage() {
+    if (currentPage > 0) {
+        showPage(currentPage - 1);
+    }
+}
+
+function restart() {
+    showPage(0);
+}
+
+function createConfetti() {
+    var colors = [
+        "#ffe6a5",
+        "#ffffff",
+        "#d9a943",
+        "#a9c8ff",
+        "#f7a8c4"
+    ];
+
+    for (var i = 0; i < 70; i++) {
+        var piece = document.createElement("div");
+
+        piece.className = "confetti";
+
+        piece.style.left = Math.random() * 100 + "vw";
+
+        piece.style.backgroundColor =
+            colors[Math.floor(Math.random() * colors.length)];
+
+        piece.style.animationDelay =
+            Math.random() * 1.5 + "s";
+
+        piece.style.animationDuration =
+            (3 + Math.random() * 3) + "s";
+
+        document.body.appendChild(piece);
+
+        setTimeout(function(element) {
+            element.remove();
+        }, 6000, piece);
+    }
+}
+</script>
+
+</body>
+</html>
